@@ -1,0 +1,101 @@
+{
+  "session_id": "20250807_140026",
+  "timestamp": "2025-08-07T14:00:26.926654",
+  "trading_universe": {
+    "size": 50,
+    "tickers": [
+      "NVDA",
+      "TSLA",
+      "AMD",
+      "GOOGL",
+      "GOOG",
+      "IRM",
+      "MSFT",
+      "FITB",
+      "KVUE",
+      "IT",
+      "DAY",
+      "OTIS",
+      "HII",
+      "GRMN",
+      "PWR",
+      "AJG",
+      "ENPH",
+      "BG",
+      "LYB",
+      "FTV",
+      "BLDR",
+      "PANW",
+      "DPZ",
+      "J",
+      "DIS",
+      "DLTR",
+      "MET",
+      "APH",
+      "GEN",
+      "BEN",
+      "IVZ",
+      "KMX",
+      "DECK",
+      "META",
+      "PCAR",
+      "LUV",
+      "ANTM",
+      "HCA",
+      "HST",
+      "HOLX",
+      "EQT",
+      "CTAS",
+      "KHC",
+      "POOL",
+      "HUBB",
+      "ROP",
+      "CPT",
+      "DHI",
+      "AAPL",
+      "MSFT"
+    ],
+    "source": "./universe_exports/tickers_screened.csv",
+    "data_quality": "screened"
+  },
+  "ensemble_strategy": {
+    "selected_agent": "a2c",
+    "available_agents": [
+      "a2c",
+      "ppo",
+      "ddpg",
+      "sac",
+      "td3"
+    ],
+    "total_agents": 5,
+    "selection_method": "ensemble_history"
+  },
+  "trading_results": {
+    "signals_generated": 47,
+    "trades_attempted": 47,
+    "successful_trades": 47,
+    "failed_trades": 0
+  },
+  "configuration": {
+    "ibkr_config": {
+      "host": "127.0.0.1",
+      "port": 7497,
+      "client_id": 1234
+    },
+    "trading_config": {
+      "initial_capital": 1009351.16,
+      "max_position_size": 1000,
+      "min_trade_size": 1,
+      "risk_threshold": 0.02,
+      "fetch_capital_from_ibkr": true
+    },
+    "paper_trading_dir": "./paper_trading"
+  },
+  "files_created": {
+    "log_file": "trading_session_20250807_131228.log",
+    "universe_metadata": "universe_metadata.json",
+    "market_data": "market_data_20250807_140026.csv",
+    "signals": "signals_20250807_140026.json",
+    "executions": "executions_20250807_140026.json"
+  }
+}

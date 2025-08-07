@@ -1,0 +1,378 @@
+[
+  {
+    "ticker": "NVDA",
+    "action": "BUY",
+    "quantity": 45,
+    "confidence": 0.4582838714122772,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979193"
+  },
+  {
+    "ticker": "TSLA",
+    "action": "SELL",
+    "quantity": 52,
+    "confidence": 0.5232466459274292,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979212"
+  },
+  {
+    "ticker": "AMD",
+    "action": "SELL",
+    "quantity": 39,
+    "confidence": 0.3913942575454712,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979219"
+  },
+  {
+    "ticker": "GOOGL",
+    "action": "BUY",
+    "quantity": 53,
+    "confidence": 0.5349454879760742,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979225"
+  },
+  {
+    "ticker": "GOOG",
+    "action": "SELL",
+    "quantity": 67,
+    "confidence": 0.6792879104614258,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979227"
+  },
+  {
+    "ticker": "IRM",
+    "action": "SELL",
+    "quantity": 40,
+    "confidence": 0.4015858769416809,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979228"
+  },
+  {
+    "ticker": "MSFT",
+    "action": "BUY",
+    "quantity": 52,
+    "confidence": 0.5251761078834534,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979230"
+  },
+  {
+    "ticker": "FITB",
+    "action": "BUY",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979236"
+  },
+  {
+    "ticker": "KVUE",
+    "action": "SELL",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979237"
+  },
+  {
+    "ticker": "IT",
+    "action": "SELL",
+    "quantity": 54,
+    "confidence": 0.5416421294212341,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979238"
+  },
+  {
+    "ticker": "DAY",
+    "action": "BUY",
+    "quantity": 52,
+    "confidence": 0.5248923897743225,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979239"
+  },
+  {
+    "ticker": "OTIS",
+    "action": "SELL",
+    "quantity": 61,
+    "confidence": 0.6150763630867004,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979240"
+  },
+  {
+    "ticker": "HII",
+    "action": "BUY",
+    "quantity": 30,
+    "confidence": 0.30505532026290894,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979241"
+  },
+  {
+    "ticker": "GRMN",
+    "action": "BUY",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979242"
+  },
+  {
+    "ticker": "PWR",
+    "action": "SELL",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979243"
+  },
+  {
+    "ticker": "AJG",
+    "action": "BUY",
+    "quantity": 92,
+    "confidence": 0.9298350214958191,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979245"
+  },
+  {
+    "ticker": "ENPH",
+    "action": "SELL",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979246"
+  },
+  {
+    "ticker": "BG",
+    "action": "SELL",
+    "quantity": 49,
+    "confidence": 0.4901995062828064,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979247"
+  },
+  {
+    "ticker": "LYB",
+    "action": "SELL",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979248"
+  },
+  {
+    "ticker": "FTV",
+    "action": "SELL",
+    "quantity": 44,
+    "confidence": 0.44982290267944336,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979249"
+  },
+  {
+    "ticker": "BLDR",
+    "action": "BUY",
+    "quantity": 10,
+    "confidence": 0.10413261502981186,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979250"
+  },
+  {
+    "ticker": "PANW",
+    "action": "SELL",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979251"
+  },
+  {
+    "ticker": "J",
+    "action": "BUY",
+    "quantity": 57,
+    "confidence": 0.5777131915092468,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979252"
+  },
+  {
+    "ticker": "DIS",
+    "action": "SELL",
+    "quantity": 44,
+    "confidence": 0.44073909521102905,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979253"
+  },
+  {
+    "ticker": "DLTR",
+    "action": "SELL",
+    "quantity": 20,
+    "confidence": 0.2014726996421814,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979254"
+  },
+  {
+    "ticker": "MET",
+    "action": "BUY",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979255"
+  },
+  {
+    "ticker": "APH",
+    "action": "BUY",
+    "quantity": 19,
+    "confidence": 0.19336925446987152,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979256"
+  },
+  {
+    "ticker": "GEN",
+    "action": "SELL",
+    "quantity": 23,
+    "confidence": 0.23810669779777527,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979257"
+  },
+  {
+    "ticker": "BEN",
+    "action": "BUY",
+    "quantity": 48,
+    "confidence": 0.4848310053348541,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979258"
+  },
+  {
+    "ticker": "IVZ",
+    "action": "BUY",
+    "quantity": 36,
+    "confidence": 0.3669571876525879,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979259"
+  },
+  {
+    "ticker": "KMX",
+    "action": "SELL",
+    "quantity": 12,
+    "confidence": 0.12458395212888718,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979260"
+  },
+  {
+    "ticker": "META",
+    "action": "SELL",
+    "quantity": 31,
+    "confidence": 0.3114434480667114,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979261"
+  },
+  {
+    "ticker": "LUV",
+    "action": "SELL",
+    "quantity": 11,
+    "confidence": 0.1129903644323349,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979266"
+  },
+  {
+    "ticker": "ANTM",
+    "action": "SELL",
+    "quantity": 27,
+    "confidence": 0.27001476287841797,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979268"
+  },
+  {
+    "ticker": "HCA",
+    "action": "BUY",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979268"
+  },
+  {
+    "ticker": "HST",
+    "action": "BUY",
+    "quantity": 21,
+    "confidence": 0.2121923565864563,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979269"
+  },
+  {
+    "ticker": "HOLX",
+    "action": "BUY",
+    "quantity": 25,
+    "confidence": 0.2520950138568878,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979270"
+  },
+  {
+    "ticker": "EQT",
+    "action": "SELL",
+    "quantity": 10,
+    "confidence": 0.10316479206085205,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979271"
+  },
+  {
+    "ticker": "CTAS",
+    "action": "SELL",
+    "quantity": 96,
+    "confidence": 0.9679839611053467,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979272"
+  },
+  {
+    "ticker": "KHC",
+    "action": "SELL",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979273"
+  },
+  {
+    "ticker": "POOL",
+    "action": "SELL",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979274"
+  },
+  {
+    "ticker": "HUBB",
+    "action": "BUY",
+    "quantity": 35,
+    "confidence": 0.3555997610092163,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979275"
+  },
+  {
+    "ticker": "ROP",
+    "action": "SELL",
+    "quantity": 100,
+    "confidence": 1.0,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979276"
+  },
+  {
+    "ticker": "CPT",
+    "action": "SELL",
+    "quantity": 49,
+    "confidence": 0.4977007508277893,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979277"
+  },
+  {
+    "ticker": "DHI",
+    "action": "SELL",
+    "quantity": 82,
+    "confidence": 0.8259517550468445,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979278"
+  },
+  {
+    "ticker": "AAPL",
+    "action": "SELL",
+    "quantity": 36,
+    "confidence": 0.367072731256485,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979281"
+  },
+  {
+    "ticker": "MSFT",
+    "action": "SELL",
+    "quantity": 52,
+    "confidence": 0.5232033729553223,
+    "agent": "a2c",
+    "timestamp": "2025-08-07T13:57:05.979283"
+  }
+]

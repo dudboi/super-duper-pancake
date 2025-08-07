@@ -1,0 +1,472 @@
+[
+  {
+    "timestamp": "2025-08-07T13:57:41.246441",
+    "ticker": "NVDA",
+    "action": "BUY",
+    "quantity": 45,
+    "order_id": 218,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.4582838714122772
+  },
+  {
+    "timestamp": "2025-08-07T13:57:41.777229",
+    "ticker": "TSLA",
+    "action": "SELL",
+    "quantity": 52,
+    "order_id": 220,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.5232466459274292
+  },
+  {
+    "timestamp": "2025-08-07T13:57:42.313041",
+    "ticker": "AMD",
+    "action": "SELL",
+    "quantity": 39,
+    "order_id": 222,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.3913942575454712
+  },
+  {
+    "timestamp": "2025-08-07T13:57:42.846858",
+    "ticker": "GOOGL",
+    "action": "BUY",
+    "quantity": 53,
+    "order_id": 224,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.5349454879760742
+  },
+  {
+    "timestamp": "2025-08-07T13:57:43.376849",
+    "ticker": "GOOG",
+    "action": "SELL",
+    "quantity": 67,
+    "order_id": 226,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.6792879104614258
+  },
+  {
+    "timestamp": "2025-08-07T13:57:43.909867",
+    "ticker": "IRM",
+    "action": "SELL",
+    "quantity": 40,
+    "order_id": 228,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.4015858769416809
+  },
+  {
+    "timestamp": "2025-08-07T13:57:44.445076",
+    "ticker": "MSFT",
+    "action": "BUY",
+    "quantity": 52,
+    "order_id": 230,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.5251761078834534
+  },
+  {
+    "timestamp": "2025-08-07T13:57:44.978795",
+    "ticker": "FITB",
+    "action": "BUY",
+    "quantity": 100,
+    "order_id": 232,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:57:45.509492",
+    "ticker": "KVUE",
+    "action": "SELL",
+    "quantity": 100,
+    "order_id": 234,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:57:46.041223",
+    "ticker": "IT",
+    "action": "SELL",
+    "quantity": 54,
+    "order_id": 236,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.5416421294212341
+  },
+  {
+    "timestamp": "2025-08-07T13:57:46.568630",
+    "ticker": "DAY",
+    "action": "BUY",
+    "quantity": 52,
+    "order_id": 238,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.5248923897743225
+  },
+  {
+    "timestamp": "2025-08-07T13:57:47.099683",
+    "ticker": "OTIS",
+    "action": "SELL",
+    "quantity": 61,
+    "order_id": 240,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.6150763630867004
+  },
+  {
+    "timestamp": "2025-08-07T13:57:47.641395",
+    "ticker": "HII",
+    "action": "BUY",
+    "quantity": 30,
+    "order_id": 242,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.30505532026290894
+  },
+  {
+    "timestamp": "2025-08-07T13:57:48.171381",
+    "ticker": "GRMN",
+    "action": "BUY",
+    "quantity": 100,
+    "order_id": 244,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:57:48.703999",
+    "ticker": "PWR",
+    "action": "SELL",
+    "quantity": 100,
+    "order_id": 246,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:57:49.237575",
+    "ticker": "AJG",
+    "action": "BUY",
+    "quantity": 92,
+    "order_id": 248,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.9298350214958191
+  },
+  {
+    "timestamp": "2025-08-07T13:57:49.769137",
+    "ticker": "ENPH",
+    "action": "SELL",
+    "quantity": 100,
+    "order_id": 250,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:57:50.298152",
+    "ticker": "BG",
+    "action": "SELL",
+    "quantity": 49,
+    "order_id": 252,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.4901995062828064
+  },
+  {
+    "timestamp": "2025-08-07T13:57:50.826948",
+    "ticker": "LYB",
+    "action": "SELL",
+    "quantity": 100,
+    "order_id": 254,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:57:51.354577",
+    "ticker": "FTV",
+    "action": "SELL",
+    "quantity": 44,
+    "order_id": 256,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.44982290267944336
+  },
+  {
+    "timestamp": "2025-08-07T13:57:51.880116",
+    "ticker": "BLDR",
+    "action": "BUY",
+    "quantity": 10,
+    "order_id": 258,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.10413261502981186
+  },
+  {
+    "timestamp": "2025-08-07T13:57:52.413351",
+    "ticker": "PANW",
+    "action": "SELL",
+    "quantity": 100,
+    "order_id": 260,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:57:52.941949",
+    "ticker": "J",
+    "action": "BUY",
+    "quantity": 57,
+    "order_id": 262,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.5777131915092468
+  },
+  {
+    "timestamp": "2025-08-07T13:57:53.485811",
+    "ticker": "DIS",
+    "action": "SELL",
+    "quantity": 44,
+    "order_id": 264,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.44073909521102905
+  },
+  {
+    "timestamp": "2025-08-07T13:57:54.017101",
+    "ticker": "DLTR",
+    "action": "SELL",
+    "quantity": 20,
+    "order_id": 266,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.2014726996421814
+  },
+  {
+    "timestamp": "2025-08-07T13:57:54.549188",
+    "ticker": "MET",
+    "action": "BUY",
+    "quantity": 100,
+    "order_id": 268,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:57:55.085961",
+    "ticker": "APH",
+    "action": "BUY",
+    "quantity": 19,
+    "order_id": 270,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.19336925446987152
+  },
+  {
+    "timestamp": "2025-08-07T13:57:55.621201",
+    "ticker": "GEN",
+    "action": "SELL",
+    "quantity": 23,
+    "order_id": 272,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.23810669779777527
+  },
+  {
+    "timestamp": "2025-08-07T13:57:56.151757",
+    "ticker": "BEN",
+    "action": "BUY",
+    "quantity": 48,
+    "order_id": 274,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.4848310053348541
+  },
+  {
+    "timestamp": "2025-08-07T13:57:57.063240",
+    "ticker": "IVZ",
+    "action": "BUY",
+    "quantity": 36,
+    "order_id": 276,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.3669571876525879
+  },
+  {
+    "timestamp": "2025-08-07T13:57:57.750481",
+    "ticker": "KMX",
+    "action": "SELL",
+    "quantity": 12,
+    "order_id": 278,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.12458395212888718
+  },
+  {
+    "timestamp": "2025-08-07T13:57:58.521173",
+    "ticker": "META",
+    "action": "SELL",
+    "quantity": 31,
+    "order_id": 280,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.3114434480667114
+  },
+  {
+    "timestamp": "2025-08-07T13:57:59.094657",
+    "ticker": "LUV",
+    "action": "SELL",
+    "quantity": 11,
+    "order_id": 282,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.1129903644323349
+  },
+  {
+    "timestamp": "2025-08-07T13:57:59.630826",
+    "ticker": "ANTM",
+    "action": "SELL",
+    "quantity": 27,
+    "order_id": 284,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.27001476287841797
+  },
+  {
+    "timestamp": "2025-08-07T13:58:00.208426",
+    "ticker": "HCA",
+    "action": "BUY",
+    "quantity": 100,
+    "order_id": 286,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:58:00.747647",
+    "ticker": "HST",
+    "action": "BUY",
+    "quantity": 21,
+    "order_id": 288,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.2121923565864563
+  },
+  {
+    "timestamp": "2025-08-07T13:58:01.310061",
+    "ticker": "HOLX",
+    "action": "BUY",
+    "quantity": 25,
+    "order_id": 290,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.2520950138568878
+  },
+  {
+    "timestamp": "2025-08-07T13:58:01.844999",
+    "ticker": "EQT",
+    "action": "SELL",
+    "quantity": 10,
+    "order_id": 292,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.10316479206085205
+  },
+  {
+    "timestamp": "2025-08-07T13:58:02.476356",
+    "ticker": "CTAS",
+    "action": "SELL",
+    "quantity": 96,
+    "order_id": 294,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.9679839611053467
+  },
+  {
+    "timestamp": "2025-08-07T13:58:03.021771",
+    "ticker": "KHC",
+    "action": "SELL",
+    "quantity": 100,
+    "order_id": 296,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:58:03.651457",
+    "ticker": "POOL",
+    "action": "SELL",
+    "quantity": 100,
+    "order_id": 298,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:58:04.244871",
+    "ticker": "HUBB",
+    "action": "BUY",
+    "quantity": 35,
+    "order_id": 300,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.3555997610092163
+  },
+  {
+    "timestamp": "2025-08-07T13:58:04.780964",
+    "ticker": "ROP",
+    "action": "SELL",
+    "quantity": 100,
+    "order_id": 302,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-07T13:58:05.312515",
+    "ticker": "CPT",
+    "action": "SELL",
+    "quantity": 49,
+    "order_id": 304,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.4977007508277893
+  },
+  {
+    "timestamp": "2025-08-07T13:58:05.848897",
+    "ticker": "DHI",
+    "action": "SELL",
+    "quantity": 82,
+    "order_id": 306,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.8259517550468445
+  },
+  {
+    "timestamp": "2025-08-07T13:58:06.379876",
+    "ticker": "AAPL",
+    "action": "SELL",
+    "quantity": 36,
+    "order_id": 308,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.367072731256485
+  },
+  {
+    "timestamp": "2025-08-07T13:58:06.926820",
+    "ticker": "MSFT",
+    "action": "SELL",
+    "quantity": 52,
+    "order_id": 310,
+    "status": "submitted",
+    "agent": "a2c",
+    "confidence": 0.5232033729553223
+  }
+]
