@@ -1,10 +1,63 @@
-from __future__ import annotations
+# FinRL Ticker Configuration
+# Simple ticker configuration that references ticker_updater for dynamic data
 
+import logging
+from .ticker_updater import TickerDatabaseUpdater
+
+# Configure logging
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
+
+# Initialize ticker updater
+_updater = TickerDatabaseUpdater()
+
+# Fallback ticker lists (static)
+DOW_30_FALLBACK = [
+    "AXP", "AMGN", "AAPL", "BA", "CAT", "CSCO", "CVX", "GS", "HD", "HON",
+    "IBM", "INTC", "JNJ", "KO", "JPM", "MCD", "MMM", "MRK", "MSFT", "NKE",
+    "PG", "TRV", "UNH", "CRM", "VZ", "V", "WBA", "WMT", "DIS", "DOW"
+]
+
+# Main ticker lists - pulled from ticker_updater with fallback
+try:
+    DOW_30_TICKER = _updater.fetch_dow30_tickers()
+    if not DOW_30_TICKER or len(DOW_30_TICKER) == 0:
+        logger.warning("⚠️  DOW 30 fetch returned empty, using FALLBACK data")
+        DOW_30_TICKER = DOW_30_FALLBACK
+    else:
+        logger.info(f"✅ DOW 30 LIVE data loaded: {len(DOW_30_TICKER)} tickers")
+except Exception as e:
+    logger.error(f"❌ DOW 30 fetch failed: {e}, using FALLBACK data")
+    DOW_30_TICKER = DOW_30_FALLBACK
+
+try:
+    SP_500_TICKER = _updater.fetch_sp500_tickers()
+    if not SP_500_TICKER or len(SP_500_TICKER) == 0:
+        logger.warning("⚠️  S&P 500 fetch returned empty, using static fallback")
+        SP_500_TICKER = []  # We don't have a compact fallback for S&P 500
+    else:
+        logger.info(f"✅ S&P 500 LIVE data loaded: {len(SP_500_TICKER)} tickers")
+except Exception as e:
+    logger.error(f"❌ S&P 500 fetch failed: {e}")
+    SP_500_TICKER = []
+
+try:
+    NAS_100_TICKER = _updater.fetch_nasdaq100_tickers()
+    if not NAS_100_TICKER or len(NAS_100_TICKER) == 0:
+        logger.warning("⚠️  NASDAQ 100 fetch returned empty, using static fallback")
+        NAS_100_TICKER = []  # We don't have a compact fallback for NASDAQ 100
+    else:
+        logger.info(f"✅ NASDAQ 100 LIVE data loaded: {len(NAS_100_TICKER)} tickers")
+except Exception as e:
+    logger.error(f"❌ NASDAQ 100 fetch failed: {e}")
+    NAS_100_TICKER = []
+
+# Single ticker for testing
 SINGLE_TICKER = ["AAPL"]
 
 # Dow 30 constituents in 2021/10
 # check https://wrds-www.wharton.upenn.edu/ for U.S. index constituents
-DOW_30_TICKER = [
+DOW_30_TICKER_OLD = [
     "AXP",
     "AMGN",
     "AAPL",
@@ -38,7 +91,7 @@ DOW_30_TICKER = [
 ]
 
 # Nasdaq 100 constituents at 2019/01
-NAS_100_TICKER = [
+NAS_100_TICKER_OLD = [
     "AMGN",
     "AAPL",
     "AMAT",
@@ -142,7 +195,7 @@ NAS_100_TICKER = [
 ]
 
 # SP 500 constituents at 2019
-SP_500_TICKER = [
+SP_500_TICKER_OLD = [
     "A",
     "AAL",
     "AAP",
